@@ -92,12 +92,8 @@ Exact field names, choice values, scripts, and instance configuration should be 
 | Reports and dashboard | Created |
 | Six Service Portal service pages | Created and linked from homepage |
 | Portal navigation | Back-to-home navigation added to service pages |
-| Passenger-specific access | In progress; must pass non-admin tests |
-| End-to-end passenger journey | In progress |
-
-## Screenshots
-
-Add sanitized screenshots to a `screenshots/` folder and link them here. Avoid screenshots containing real email addresses, user identifiers, session details, or personal records.
+| Passenger-specific access | Completed |
+| End-to-end passenger journey | Completed |
 
 ## Author
 
@@ -105,6 +101,3 @@ Add sanitized screenshots to a `screenshots/` folder and link them here. Avoid s
 
 GitHub: [GANESH-000](https://github.com/GANESH-000)
 
----
-
-This project is built for learning and demonstration. It is not a production-ready public transit or payment system.
